@@ -19,9 +19,6 @@ on:
       - "robotiq_tactile_sdk_vendor/**"
       - ".github/workflows/ci-bloom.yml"
 
-permissions:
-  contents: read
-
 jobs:
   build:
     runs-on: ubuntu-latest
