@@ -1,0 +1,29 @@
+Format: 1.8
+Date: Tue, 24 Nov 2026 00:00:00 -0000
+Source: ros-humble-robotiq-msgs
+Binary: ros-humble-robotiq-msgs
+Built-For-Profiles: noudeb
+Architecture: amd64
+Version: 1.3.0-125-gc3e23b8-2026.12.02.12.22
+Distribution: jammy
+Urgency: high
+Maintainer: "Robotiq" <ros@robotiq.com>
+Changed-By: "Robotiq" <ros@robotiq.com>
+Description:
+ ros-humble-robotiq-msgs - Messages for the Robotiq gripper driver and controllers.
+Changes:
+ ros-humble-robotiq-msgs (1.3.0-125-gc3e23b8-2026.12.02.12.22) jammy; urgency=high
+ .
+   * First release on the ROS build farm. Earlier releases: https://github.com/robotiq/robotiq-ros/releases
+Checksums-Sha1:
+ d710cd6067abc5132a18992f5389a02a53a66d28 139570 ros-humble-robotiq-msgs-dbgsym_1.3.0-125-gc3e23b8-2026.12.02.12.22_amd64.ddeb
+ 3458b1a25b19efca41ede01f589aa76c7df44256 14862 ros-humble-robotiq-msgs_1.3.0-125-gc3e23b8-2026.12.02.12.22_amd64.buildinfo
+ 15c91d35e5a765361bd2ccd281843ec486b221eb 42904 ros-humble-robotiq-msgs_1.3.0-125-gc3e23b8-2026.12.02.12.22_amd64.deb
+Checksums-Sha256:
+ 2701e686cf6a8fc3017db2d135d8d2d7937789176f6fb95ec937d08f7788f7e1 139570 ros-humble-robotiq-msgs-dbgsym_1.3.0-125-gc3e23b8-2026.12.02.12.22_amd64.ddeb
+ bd7145d6492cea68e29a337f614e2e0f86c1102617081021409c5528bceac62a 14862 ros-humble-robotiq-msgs_1.3.0-125-gc3e23b8-2026.12.02.12.22_amd64.buildinfo
+ 3a37e98c8bc33040a6066d710302d89cc6316426ea887cae76adce0f921e0b3d 42904 ros-humble-robotiq-msgs_1.3.0-125-gc3e23b8-2026.12.02.12.22_amd64.deb
+Files:
+ e85585b3e028838976a08fd2dd24cdad 139570 debug optional ros-humble-robotiq-msgs-dbgsym_1.3.0-125-gc3e23b8-2026.12.02.12.22_amd64.ddeb
+ b4f3450a1611b90551d5a0d399291b36 14862 misc optional ros-humble-robotiq-msgs_1.3.0-125-gc3e23b8-2026.12.02.12.22_amd64.buildinfo
+ b67b61af317f58dfa6958818e464904e 42904 misc optional ros-humble-robotiq-msgs_1.3.0-125-gc3e23b8-2026.12.02.12.22_amd64.deb

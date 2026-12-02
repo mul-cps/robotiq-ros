@@ -1,0 +1,29 @@
+Format: 1.8
+Date: Tue, 24 Nov 2026 00:00:00 -0000
+Source: ros-humble-robotiq-driver
+Binary: ros-humble-robotiq-driver
+Built-For-Profiles: noudeb
+Architecture: amd64
+Version: 1.3.0-125-gc3e23b8-2026.12.02.12.25
+Distribution: jammy
+Urgency: high
+Maintainer: "Robotiq" <ros@robotiq.com>
+Changed-By: "Robotiq" <ros@robotiq.com>
+Description:
+ ros-humble-robotiq-driver - ROS2 driver package for the Robotiq gripper.
+Changes:
+ ros-humble-robotiq-driver (1.3.0-125-gc3e23b8-2026.12.02.12.25) jammy; urgency=high
+ .
+   * First release on the ROS build farm. Earlier releases: https://github.com/robotiq/robotiq-ros/releases
+Checksums-Sha1:
+ 1332b819d0626f65ccd2e3a057e2a09d26c56dc3 723784 ros-humble-robotiq-driver-dbgsym_1.3.0-125-gc3e23b8-2026.12.02.12.25_amd64.ddeb
+ c89fbf9194682a7092968cadacb93bb550356841 18244 ros-humble-robotiq-driver_1.3.0-125-gc3e23b8-2026.12.02.12.25_amd64.buildinfo
+ b5b08ad815048115569e6746ebe31c81b88adc66 129542 ros-humble-robotiq-driver_1.3.0-125-gc3e23b8-2026.12.02.12.25_amd64.deb
+Checksums-Sha256:
+ 25a1f6af079c83408743fa60f0c31c6e602a6fc6ddcd206c98885634f0710da1 723784 ros-humble-robotiq-driver-dbgsym_1.3.0-125-gc3e23b8-2026.12.02.12.25_amd64.ddeb
+ b2e5aa4445a5d14e3c5dfb861012193fcfe9edce548a436fc325e226121e0a28 18244 ros-humble-robotiq-driver_1.3.0-125-gc3e23b8-2026.12.02.12.25_amd64.buildinfo
+ 6f520d045ebd35104aa9b27e94aa93da8e8f9eb6ef5ec505195c1fd9aa0a62f6 129542 ros-humble-robotiq-driver_1.3.0-125-gc3e23b8-2026.12.02.12.25_amd64.deb
+Files:
+ 7c27b21e38e82639379629150996652a 723784 debug optional ros-humble-robotiq-driver-dbgsym_1.3.0-125-gc3e23b8-2026.12.02.12.25_amd64.ddeb
+ f5299923cfe8c8f280bc4ed06724630e 18244 misc optional ros-humble-robotiq-driver_1.3.0-125-gc3e23b8-2026.12.02.12.25_amd64.buildinfo
+ 6db1df9d84f15bf0a71c58b282a5b8f2 129542 misc optional ros-humble-robotiq-driver_1.3.0-125-gc3e23b8-2026.12.02.12.25_amd64.deb

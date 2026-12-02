@@ -1,0 +1,272 @@
+Package: ros-humble-robotiq-controllers-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 1.3.0-125-gc3e23b8-2026.12.02.12.26
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-humble-robotiq-controllers
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 3027
+Depends: ros-humble-robotiq-controllers (= 1.3.0-125-gc3e23b8-2026.12.02.12.26)
+Filename: ./ros-humble-robotiq-controllers-dbgsym_1.3.0-125-gc3e23b8-2026.12.02.12.26_amd64.ddeb
+Size: 2765878
+MD5sum: 03a302f3d0bd29d31a94a3b364740620
+SHA1: eb5cec9a58c9adef46d7c5cda5a3572ad1dad691
+SHA256: 574b1e945cc4bd160f28448767e63a12420f0db4d353db37944410a3489eb069
+SHA512: f9d96552651791815ca98074f5f1584d4a3383617ef4c6d2b6bfa0a29a4911d3e5feb53d071ff0088e4f6fd0e2d691520bcebb2f67315742c9a249c9d7b0e9c1
+Description: debug symbols for ros-humble-robotiq-controllers
+Build-Ids: 1df722ab011d0b2716305dc44f1fed707be4a189
+
+Package: ros-humble-robotiq-controllers
+Architecture: amd64
+Version: 1.3.0-125-gc3e23b8-2026.12.02.12.26
+Priority: optional
+Section: misc
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 642
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libfmt8 (>= 8.1.1+ds1), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 12), libtinyxml2-9 (>= 8.0.0), ros-humble-controller-interface, ros-humble-gripper-controllers, ros-humble-hardware-interface, ros-humble-rclcpp-action, ros-humble-realtime-tools, ros-humble-robotiq-driver, ros-humble-robotiq-msgs, ros-humble-sensor-msgs, ros-humble-std-srvs, ros-humble-tinyxml2-vendor
+Filename: ./ros-humble-robotiq-controllers_1.3.0-125-gc3e23b8-2026.12.02.12.26_amd64.deb
+Size: 169586
+MD5sum: 1a9adf9819cacbf7448f5a231a1b220d
+SHA1: 854feab8e33ac1355a861331e9979312eba21a82
+SHA256: dda1ae144835d99f7639b4f7692cfb2ed4807809b0a5c4cafc1685a8175204f1
+SHA512: c9ff27fd73ac08799b1b0bbfb71ff276bc9a09b8780cf63f68aa2177e185398045120bcba49a60e225437156d61dd686f5b5d88764311d48359853fa8b7125d8
+Homepage: https://index.ros.org/p/robotiq_controllers/#humble
+Description: Controllers for the Robotiq gripper.
+
+Package: ros-humble-robotiq-description
+Architecture: amd64
+Version: 1.3.0-125-gc3e23b8-2026.12.02.12.29
+Priority: optional
+Section: misc
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 20948
+Depends: ros-humble-gripper-controllers, ros-humble-joint-state-broadcaster, ros-humble-joint-state-publisher-gui, ros-humble-launch, ros-humble-launch-ros, ros-humble-robot-state-publisher, ros-humble-robotiq-controllers, ros-humble-ros2-control, ros-humble-rviz2, ros-humble-urdf, ros-humble-xacro
+Filename: ./ros-humble-robotiq-description_1.3.0-125-gc3e23b8-2026.12.02.12.29_amd64.deb
+Size: 4992548
+MD5sum: e466b7ccfeb51dfc4957b88bca94fa12
+SHA1: 17591bbab97ec26e42948d49976072fdfc3289d5
+SHA256: 86240492e3d8c5366d572087be2c32eac71de297abf1b850c62fed73d4e7adf3
+SHA512: 7f9583a385b88979502629e385cb9a7a1f8065a4431fe7e434e7ed4d6582e2c53205d7d86bc70f35a69355ce3a403e3eea3f3106f3885cc68ef03dcc5306bc8e
+Homepage: https://index.ros.org/p/robotiq_description/#humble
+Description: URDF and xacro description package for the Robotiq gripper.
+
+Package: ros-humble-robotiq-driver-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 1.3.0-125-gc3e23b8-2026.12.02.12.25
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-humble-robotiq-driver
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 814
+Depends: ros-humble-robotiq-driver (= 1.3.0-125-gc3e23b8-2026.12.02.12.25)
+Filename: ./ros-humble-robotiq-driver-dbgsym_1.3.0-125-gc3e23b8-2026.12.02.12.25_amd64.ddeb
+Size: 723784
+MD5sum: 7c27b21e38e82639379629150996652a
+SHA1: 1332b819d0626f65ccd2e3a057e2a09d26c56dc3
+SHA256: 25a1f6af079c83408743fa60f0c31c6e602a6fc6ddcd206c98885634f0710da1
+SHA512: 3614ecfb7334bb11bb497f01afe63cfc1c1cc3de5eb49415747fec9b7de0d33b05ee9bda12acee957cb8451481553945186f8154d33ce815d0374f0f5671a9d6
+Description: debug symbols for ros-humble-robotiq-driver
+Build-Ids: 3543d2c9053da262d12b4b67d0386bf11ba58c05
+
+Package: ros-humble-robotiq-driver
+Architecture: amd64
+Version: 1.3.0-125-gc3e23b8-2026.12.02.12.25
+Priority: optional
+Section: misc
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 448
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 11), ros-humble-hardware-interface, ros-humble-lifecycle-msgs, ros-humble-pluginlib, ros-humble-rclcpp, ros-humble-rclcpp-lifecycle, ros-humble-robotiq-grippers-sdk-vendor
+Filename: ./ros-humble-robotiq-driver_1.3.0-125-gc3e23b8-2026.12.02.12.25_amd64.deb
+Size: 129542
+MD5sum: 6db1df9d84f15bf0a71c58b282a5b8f2
+SHA1: b5b08ad815048115569e6746ebe31c81b88adc66
+SHA256: 6f520d045ebd35104aa9b27e94aa93da8e8f9eb6ef5ec505195c1fd9aa0a62f6
+SHA512: c91e9db2b7e88e8a95cfce299d8db85d3d4b651d235118d143046b9b037cce250aa227fa4e82a45ae899b214b37382ee8984ebb95b4946fb91a11909604ec6d4
+Homepage: https://index.ros.org/p/robotiq_driver/#humble
+Description: ROS2 driver package for the Robotiq gripper.
+
+Package: ros-humble-robotiq-grippers-sdk-vendor
+Architecture: amd64
+Version: 1.3.0-125-gc3e23b8-2026.12.02.12.22
+Priority: optional
+Section: misc
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 613
+Filename: ./ros-humble-robotiq-grippers-sdk-vendor_1.3.0-125-gc3e23b8-2026.12.02.12.22_amd64.deb
+Size: 119564
+MD5sum: 4833f5d8423994a67358b2e5dd5fffb5
+SHA1: d1b1e6e99a9d76d9f6a942f9f96d8a33bc977b56
+SHA256: 0936d7e49b5a7f5d0951d1b8c4145a87a9866a87e4b2c832d24c0ccf6f8aafbb
+SHA512: 3c09a6a2ea27a7efa3b39822b74423bb891dbc40903d8450e25796bdc26a9cee37e9097ac45b492c8a17eca178d525815ecb9f7a8fe6525bd24e51a19ec779a6
+Homepage: https://github.com/robotiq/robotiq-sdk/tree/main/grippers
+Description: Builds the Robotiq grippers C++ SDK (github.com/robotiq/robotiq-sdk, grippers/) at a pinned version, for the ROS packages that use it.
+
+Package: ros-humble-robotiq-hardware-tests-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 1.3.0-125-gc3e23b8-2026.12.02.12.27
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-humble-robotiq-hardware-tests
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 200
+Depends: ros-humble-robotiq-hardware-tests (= 1.3.0-125-gc3e23b8-2026.12.02.12.27)
+Filename: ./ros-humble-robotiq-hardware-tests-dbgsym_1.3.0-125-gc3e23b8-2026.12.02.12.27_amd64.ddeb
+Size: 178774
+MD5sum: 88666837f71723d226b70bb35c36c02a
+SHA1: 0b4643d79a6aa927d44263082fd0539954721624
+SHA256: 3040bad355f8d7fbb2c94089235682abac8716e2cf9b3547e04b2b534af4f1a7
+SHA512: 22d2f9e16ec6fdfc0e152e4f77e387c2c8e82c867aaa5031f1849874d1e89bfbba0070ffc0621c815084b35e73d7cdd6ee9b2ff2e4c9e47ed7738f04f09b8d19
+Description: debug symbols for ros-humble-robotiq-hardware-tests
+Build-Ids: 6fa56f60015606ed65236f52a1b36e090479f809
+
+Package: ros-humble-robotiq-hardware-tests
+Architecture: amd64
+Version: 1.3.0-125-gc3e23b8-2026.12.02.12.27
+Priority: optional
+Section: misc
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 79
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 5.2), ros-humble-launch, ros-humble-launch-ros, ros-humble-robotiq-driver
+Filename: ./ros-humble-robotiq-hardware-tests_1.3.0-125-gc3e23b8-2026.12.02.12.27_amd64.deb
+Size: 16296
+MD5sum: 6616b73cee2bed61e93cd44a87b69527
+SHA1: fef976f5edfb800714d87fd0627f604b6a4e12f6
+SHA256: 1b681ac635a07415abd4ac500028b83c8748c3be5f2246a4003fae6b7811af51
+SHA512: 1bddb67510e6647f46cb0fc7b6cec20a2f857fa1c19740351b64904eafd1222d722c9fa220d1ba80f33ce9aa2dffa3715dfc1f91020013e2b01ce52a359f20fc
+Homepage: https://index.ros.org/p/robotiq_hardware_tests/#humble
+Description: ROS2 driver for the Robotiq gripper.
+
+Package: ros-humble-robotiq-msgs-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 1.3.0-125-gc3e23b8-2026.12.02.12.22
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-humble-robotiq-msgs
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 242
+Depends: ros-humble-robotiq-msgs (= 1.3.0-125-gc3e23b8-2026.12.02.12.22)
+Filename: ./ros-humble-robotiq-msgs-dbgsym_1.3.0-125-gc3e23b8-2026.12.02.12.22_amd64.ddeb
+Size: 139570
+MD5sum: e85585b3e028838976a08fd2dd24cdad
+SHA1: d710cd6067abc5132a18992f5389a02a53a66d28
+SHA256: 2701e686cf6a8fc3017db2d135d8d2d7937789176f6fb95ec937d08f7788f7e1
+SHA512: bd35c414262f3ca4296b0f1369e60ebe273ec5545245c49ad73d5319ae61603c73634bafa9c0efaacde4ef07f70d5f49d49e5645492e7afe53aebe8e166d6e2b
+Description: debug symbols for ros-humble-robotiq-msgs
+Build-Ids: 22a318c72ace6114c5a1462ef8ef2b1552c86709 259a4c51b0d9a544838c8e704c76133a4bbd0668 5bff071d22218231f1f1ffacb416acbc9a6572cb 66399f329c2cbc009183823583ea0f4984859c71 79d9fa44953f6b5b433562632c0f37ebb5416106 7be0ea6976e2af4ca0ad7b0de27bbbf5a4873e1c 868332a88eacd40c05741452c6023a8a8c1c8e2d cd81137fa72956faf5445fdd4f16dc0b0dac3182 d0a6cd59e9f9a924ee3b6d1ccf3e46a966637a73 ebc8fd62bd3e8e1ab49828c1586d275423912c6d f293d9b80a24713dcc0e0843b132fe09e35c06ea fd8afe2c356d0dc6acbf52feab654e0b04296aeb
+
+Package: ros-humble-robotiq-msgs
+Architecture: amd64
+Version: 1.3.0-125-gc3e23b8-2026.12.02.12.22
+Priority: optional
+Section: misc
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 474
+Depends: libc6 (>= 2.4), libgcc-s1 (>= 3.3.1), libpython3.10 (>= 3.10.0), libstdc++6 (>= 5.2), ros-humble-fastcdr, ros-humble-rosidl-default-runtime, ros-humble-std-msgs
+Filename: ./ros-humble-robotiq-msgs_1.3.0-125-gc3e23b8-2026.12.02.12.22_amd64.deb
+Size: 42904
+MD5sum: b67b61af317f58dfa6958818e464904e
+SHA1: 15c91d35e5a765361bd2ccd281843ec486b221eb
+SHA256: 3a37e98c8bc33040a6066d710302d89cc6316426ea887cae76adce0f921e0b3d
+SHA512: 1bd026c41aaf1f57182571b730d2a7b9b8e84b64bca86be706d037105f5a23675c6c459c0573798d66c57a2a726c46ce78523b2a5e4b1e38bb17ffdd455b18de
+Homepage: https://index.ros.org/p/robotiq_msgs/#humble
+Description: Messages for the Robotiq gripper driver and controllers.
+
+Package: ros-humble-robotiq-tactile-sdk-vendor-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 1.3.0-125-gc3e23b8-2026.12.02.12.23
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-humble-robotiq-tactile-sdk-vendor
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 194
+Depends: ros-humble-robotiq-tactile-sdk-vendor (= 1.3.0-125-gc3e23b8-2026.12.02.12.23)
+Filename: ./ros-humble-robotiq-tactile-sdk-vendor-dbgsym_1.3.0-125-gc3e23b8-2026.12.02.12.23_amd64.ddeb
+Size: 174722
+MD5sum: 9362dc4d24d7480da48ebbda9e720328
+SHA1: b1b63c2304e785bac9bdac7c8d8c086447a0fda1
+SHA256: 2dc90547fb7ecf9767d4955e42050b78667c53227333e6913c17eebdeb82a2a6
+SHA512: c6c4fc404cfa6965fbe96cb729f78f78eee2086bdf97f1cc32a6ebdac8bc6147939b13c887ef1057d3f131a126d31a03331f638e5e69d8e54185a13f95bb05f3
+Description: debug symbols for ros-humble-robotiq-tactile-sdk-vendor
+Build-Ids: 2de662a90cdc097659aa8c9d5081a3633c2535a7
+
+Package: ros-humble-robotiq-tactile-sdk-vendor
+Architecture: amd64
+Version: 1.3.0-125-gc3e23b8-2026.12.02.12.23
+Priority: optional
+Section: misc
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 171
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 6)
+Filename: ./ros-humble-robotiq-tactile-sdk-vendor_1.3.0-125-gc3e23b8-2026.12.02.12.23_amd64.deb
+Size: 36578
+MD5sum: 4ae8d92c584290c325bc5dc0906aeb06
+SHA1: b005937098eeead49f8b9a5d10bffcc37ee9653a
+SHA256: fc9a87169731eb96ab9fe5fc852d0b53b45fb545018cb0f75a918e4a61aa6e82
+SHA512: 12caacd14a1a31e854859f1ee1e87d2fc8e5123f29e7068a5bae9067f231304caba435bff1f57da10dfb6d4fb6d83403bd43b938bcdf48e0f1720b007f2a8d79
+Homepage: https://github.com/robotiq/robotiq-sdk/tree/main/tsf
+Description: Builds the Robotiq tactile sensors C++ SDK (github.com/robotiq/robotiq-sdk, tsf/) at a pinned release, for the ROS packages that use it.
+
+Package: ros-humble-robotiq-test-support
+Architecture: amd64
+Version: 1.3.0-125-gc3e23b8-2026.12.02.12.24
+Priority: optional
+Section: misc
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 53
+Depends: ros-humble-ament-cmake-gtest, ros-humble-rclcpp, ros-humble-rcpputils
+Filename: ./ros-humble-robotiq-test-support_1.3.0-125-gc3e23b8-2026.12.02.12.24_amd64.deb
+Size: 8454
+MD5sum: 3c2d5831e2aec378b50e4165f68aa258
+SHA1: 397ec3dd7796db41d16e18a158cae136910769e8
+SHA256: 6df277ac422901e31e7148cacc75f96195e0c1c673fb304839ae5d468268991c
+SHA512: b6096c363a06a6c2afdfc263fbf0d0f552e84609915e4acf0463282704c6a0d65158e1ff01c9b8e946ef1548d371a36b1ff4cafa139b2b8c1de01227040261da
+Homepage: https://index.ros.org/p/robotiq_test_support/#humble
+Description: Shared gtest main for the test suites that create nodes.
+
+Package: ros-humble-robotiq-tsf-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 1.3.0-125-gc3e23b8-2026.12.02.12.30
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-humble-robotiq-tsf
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 6853
+Depends: ros-humble-robotiq-tsf (= 1.3.0-125-gc3e23b8-2026.12.02.12.30)
+Filename: ./ros-humble-robotiq-tsf-dbgsym_1.3.0-125-gc3e23b8-2026.12.02.12.30_amd64.ddeb
+Size: 5699282
+MD5sum: 138bf9625e6a822edea04eaf729e4669
+SHA1: ad240ecdd5e62f2a56998ed9bbf2e131c68df030
+SHA256: 893a40351247f85835c5b29ebcd279391e7940fd9b614f2514bb96e28790c213
+SHA512: 11aa47aedd155c15eb5dff4a2a4561e58e326ed66f80c81f4e4fa8fbf9b679956e70e452203fc4edd44312abbcefe8462ec30d3cc900e27409cfe61f9ab087f7
+Description: debug symbols for ros-humble-robotiq-tsf
+Build-Ids: 0a4c39c977adf35cd126af349c77c0904192dbff 249f45f8e241f4f2fc8e45530cb135ab578ff544 30f61c89bef8196d70f262e94fb154dd088fa6f1 32264cd9c7cd0aa7b591b08bac84bd593defa1b9 374cc3085a1621cb0ab9eb139d26607075eea7ab 378388f32895f2ffa1e05855739a79ef51e702dc 432562ca6c7dbf3562e885701a2bd43d445437aa 4585c49736ae1ca7bc0d6fc6e905f49b4a57254e c6f0a3862a1edc06d61dcc134b466a8caef7ec23 ca4e89215851edf7040f7f863ffd7d23de9d44ad ce2c821b3146c6f990c9da9867002b7a0c4e10ef ceed92ed93b1704db98949d7767c1e8032ecfc37 e2df41cb080f6a5881e8e24ae4d0c80f808ac076 e9fc5c741325acda05cfa7ef4d29760e3a7388d4 f91a89d7ec818a44b315c01b6bfd419e6f9c33d5
+
+Package: ros-humble-robotiq-tsf
+Architecture: amd64
+Version: 1.3.0-125-gc3e23b8-2026.12.02.12.30
+Priority: optional
+Section: misc
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 2718
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libpython3.10 (>= 3.10.0), libstdc++6 (>= 11), ros-humble-fastcdr, libeigen3-dev, python3-numpy, ros-humble-ament-index-cpp, ros-humble-geometry-msgs, ros-humble-launch, ros-humble-launch-ros, ros-humble-rclcpp, ros-humble-rclpy, ros-humble-robotiq-description, ros-humble-robotiq-tactile-sdk-vendor, ros-humble-rosidl-default-generators, ros-humble-rosidl-default-runtime, ros-humble-rviz2, ros-humble-sensor-msgs, ros-humble-std-msgs, ros-humble-tf2-ros, ros-humble-visualization-msgs
+Filename: ./ros-humble-robotiq-tsf_1.3.0-125-gc3e23b8-2026.12.02.12.30_amd64.deb
+Size: 326128
+MD5sum: 68bc2dc5a17a8ba7ae369fcd559023a5
+SHA1: aef92613cbf4a50e813183453802953835acd09a
+SHA256: f0be8cc80b9a533fb36ab5c53f20bc184b374b84028324e1e2c37fd90831fd81
+SHA512: dbece7bffa7b55f87fa60893364a5bcf2eaa75cdabf4a1a593d9861b4fea3dbfd45f59ef42fb29ed3d3fcb75b45bf472a5dd69ef851d6f3076086a01079783ec
+Homepage: https://github.com/ets-laboratory/tactilesensors4
+Description: ROS 2 tactile sensing package for the Robotiq TSF-85 (Humble, Jazzy, Lyrical).
+

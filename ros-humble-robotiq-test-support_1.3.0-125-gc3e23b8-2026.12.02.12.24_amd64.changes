@@ -1,0 +1,24 @@
+Format: 1.8
+Date: Tue, 24 Nov 2026 00:00:00 -0000
+Source: ros-humble-robotiq-test-support
+Binary: ros-humble-robotiq-test-support
+Built-For-Profiles: noudeb
+Architecture: amd64
+Version: 1.3.0-125-gc3e23b8-2026.12.02.12.24
+Distribution: jammy
+Urgency: high
+Maintainer: "Robotiq" <ros@robotiq.com>
+Changed-By: "Robotiq" <ros@robotiq.com>
+Description:
+ ros-humble-robotiq-test-support - Shared gtest main for the test suites that create nodes.
+Changes:
+ ros-humble-robotiq-test-support (1.3.0-125-gc3e23b8-2026.12.02.12.24) jammy; urgency=high
+Checksums-Sha1:
+ 2493f79e6f233cd329b9fc58d0b6899c26f03ed0 15808 ros-humble-robotiq-test-support_1.3.0-125-gc3e23b8-2026.12.02.12.24_amd64.buildinfo
+ 397ec3dd7796db41d16e18a158cae136910769e8 8454 ros-humble-robotiq-test-support_1.3.0-125-gc3e23b8-2026.12.02.12.24_amd64.deb
+Checksums-Sha256:
+ 18b9a412d70c04f8490e5738b425b0139dc83a63d5371b5a9c2b6543fe9b3d82 15808 ros-humble-robotiq-test-support_1.3.0-125-gc3e23b8-2026.12.02.12.24_amd64.buildinfo
+ 6df277ac422901e31e7148cacc75f96195e0c1c673fb304839ae5d468268991c 8454 ros-humble-robotiq-test-support_1.3.0-125-gc3e23b8-2026.12.02.12.24_amd64.deb
+Files:
+ 4a432b95853d231bc5e28d561d859075 15808 misc optional ros-humble-robotiq-test-support_1.3.0-125-gc3e23b8-2026.12.02.12.24_amd64.buildinfo
+ 3c2d5831e2aec378b50e4165f68aa258 8454 misc optional ros-humble-robotiq-test-support_1.3.0-125-gc3e23b8-2026.12.02.12.24_amd64.deb
