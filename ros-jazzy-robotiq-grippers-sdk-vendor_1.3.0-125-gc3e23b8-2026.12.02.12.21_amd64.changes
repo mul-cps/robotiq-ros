@@ -1,0 +1,26 @@
+Format: 1.8
+Date: Tue, 24 Nov 2026 00:00:00 -0000
+Source: ros-jazzy-robotiq-grippers-sdk-vendor
+Binary: ros-jazzy-robotiq-grippers-sdk-vendor
+Built-For-Profiles: noudeb
+Architecture: amd64
+Version: 1.3.0-125-gc3e23b8-2026.12.02.12.21
+Distribution: noble
+Urgency: high
+Maintainer: "Robotiq" <ros@robotiq.com>
+Changed-By: "Robotiq" <ros@robotiq.com>
+Description:
+ ros-jazzy-robotiq-grippers-sdk-vendor - Builds the Robotiq grippers C++ SDK (github.com/robotiq/robotiq-s
+Changes:
+ ros-jazzy-robotiq-grippers-sdk-vendor (1.3.0-125-gc3e23b8-2026.12.02.12.21) noble; urgency=high
+ .
+   * Builds robotiq-sdk v3.2.0.
+Checksums-Sha1:
+ 5b6ae93afb0313fcc5c46c094511d21e0139929f 9970 ros-jazzy-robotiq-grippers-sdk-vendor_1.3.0-125-gc3e23b8-2026.12.02.12.21_amd64.buildinfo
+ 82f3b6eb7e1c653dc469a1364469510d2c1032fa 121672 ros-jazzy-robotiq-grippers-sdk-vendor_1.3.0-125-gc3e23b8-2026.12.02.12.21_amd64.deb
+Checksums-Sha256:
+ fc5b9d6af5de66e468c3f2190afa67459616f2d4f63c71a2df0f8785573d2c9a 9970 ros-jazzy-robotiq-grippers-sdk-vendor_1.3.0-125-gc3e23b8-2026.12.02.12.21_amd64.buildinfo
+ 39091f9e75510fec786070d2ca8cf7d9f839cd008155ffbec67b586f978fbc4d 121672 ros-jazzy-robotiq-grippers-sdk-vendor_1.3.0-125-gc3e23b8-2026.12.02.12.21_amd64.deb
+Files:
+ fe1de131eb13e7a9e8e5bc36af46a7cd 9970 misc optional ros-jazzy-robotiq-grippers-sdk-vendor_1.3.0-125-gc3e23b8-2026.12.02.12.21_amd64.buildinfo
+ d872d52c39a1c2798384385eb5230014 121672 misc optional ros-jazzy-robotiq-grippers-sdk-vendor_1.3.0-125-gc3e23b8-2026.12.02.12.21_amd64.deb

@@ -1,0 +1,26 @@
+Format: 1.8
+Date: Tue, 24 Nov 2026 00:00:00 -0000
+Source: ros-jazzy-robotiq-description
+Binary: ros-jazzy-robotiq-description
+Built-For-Profiles: noudeb
+Architecture: amd64
+Version: 1.3.0-125-gc3e23b8-2026.12.02.12.28
+Distribution: noble
+Urgency: high
+Maintainer: "Robotiq" <ros@robotiq.com>
+Changed-By: "Robotiq" <ros@robotiq.com>
+Description:
+ ros-jazzy-robotiq-description - URDF and xacro description package for the Robotiq gripper.
+Changes:
+ ros-jazzy-robotiq-description (1.3.0-125-gc3e23b8-2026.12.02.12.28) noble; urgency=high
+ .
+   * First release on the ROS build farm. Earlier releases: https://github.com/robotiq/robotiq-ros/releases
+Checksums-Sha1:
+ a6f62490d017f2c524dba2b7d047b6fcc0f4c66a 12096 ros-jazzy-robotiq-description_1.3.0-125-gc3e23b8-2026.12.02.12.28_amd64.buildinfo
+ e97e68440070f0d753be8eecd1f4ceacbd924645 4935618 ros-jazzy-robotiq-description_1.3.0-125-gc3e23b8-2026.12.02.12.28_amd64.deb
+Checksums-Sha256:
+ 16bfde3ab3f8cb3aed90f91d0acf0871505b366c683407a1342a9b10c0494939 12096 ros-jazzy-robotiq-description_1.3.0-125-gc3e23b8-2026.12.02.12.28_amd64.buildinfo
+ b55a60180e36b4e2375a93b93d953235d026d201451b05e08b8f2c4e23a7c845 4935618 ros-jazzy-robotiq-description_1.3.0-125-gc3e23b8-2026.12.02.12.28_amd64.deb
+Files:
+ 1fa9c885caaa8697e65641d1cb679aa1 12096 misc optional ros-jazzy-robotiq-description_1.3.0-125-gc3e23b8-2026.12.02.12.28_amd64.buildinfo
+ b6546a8329d67009069431ba98f9bef1 4935618 misc optional ros-jazzy-robotiq-description_1.3.0-125-gc3e23b8-2026.12.02.12.28_amd64.deb

@@ -1,0 +1,24 @@
+Format: 1.8
+Date: Tue, 24 Nov 2026 00:00:00 -0000
+Source: ros-jazzy-robotiq-test-support
+Binary: ros-jazzy-robotiq-test-support
+Built-For-Profiles: noudeb
+Architecture: amd64
+Version: 1.3.0-125-gc3e23b8-2026.12.02.12.24
+Distribution: noble
+Urgency: high
+Maintainer: "Robotiq" <ros@robotiq.com>
+Changed-By: "Robotiq" <ros@robotiq.com>
+Description:
+ ros-jazzy-robotiq-test-support - Shared gtest main for the test suites that create nodes.
+Changes:
+ ros-jazzy-robotiq-test-support (1.3.0-125-gc3e23b8-2026.12.02.12.24) noble; urgency=high
+Checksums-Sha1:
+ cc7ed583608c98902f30237a64a14d6ebe57f55e 17233 ros-jazzy-robotiq-test-support_1.3.0-125-gc3e23b8-2026.12.02.12.24_amd64.buildinfo
+ 237a26954e4cc4e3200f6085da744a29a07431df 8532 ros-jazzy-robotiq-test-support_1.3.0-125-gc3e23b8-2026.12.02.12.24_amd64.deb
+Checksums-Sha256:
+ e116782d43f6cf671e03fea7520b5235d85e12413b83b1c7505ee68779d26653 17233 ros-jazzy-robotiq-test-support_1.3.0-125-gc3e23b8-2026.12.02.12.24_amd64.buildinfo
+ 4d34a57d7b61c057e942f1c78eaf9f4864e5807bc280fb06285de069b583318a 8532 ros-jazzy-robotiq-test-support_1.3.0-125-gc3e23b8-2026.12.02.12.24_amd64.deb
+Files:
+ 8ee10380a4ca5e8f5f03c60a0298496b 17233 misc optional ros-jazzy-robotiq-test-support_1.3.0-125-gc3e23b8-2026.12.02.12.24_amd64.buildinfo
+ 64911c2ad6f8cfb4a4ddf8f3dbda1089 8532 misc optional ros-jazzy-robotiq-test-support_1.3.0-125-gc3e23b8-2026.12.02.12.24_amd64.deb

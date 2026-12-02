@@ -1,0 +1,29 @@
+Format: 1.8
+Date: Tue, 24 Nov 2026 00:00:00 -0000
+Source: ros-jazzy-robotiq-driver
+Binary: ros-jazzy-robotiq-driver
+Built-For-Profiles: noudeb
+Architecture: amd64
+Version: 1.3.0-125-gc3e23b8-2026.12.02.12.25
+Distribution: noble
+Urgency: high
+Maintainer: "Robotiq" <ros@robotiq.com>
+Changed-By: "Robotiq" <ros@robotiq.com>
+Description:
+ ros-jazzy-robotiq-driver - ROS2 driver package for the Robotiq gripper.
+Changes:
+ ros-jazzy-robotiq-driver (1.3.0-125-gc3e23b8-2026.12.02.12.25) noble; urgency=high
+ .
+   * First release on the ROS build farm. Earlier releases: https://github.com/robotiq/robotiq-ros/releases
+Checksums-Sha1:
+ ff758270f5711eecfd1e5a0fbcbe6f6d277fd3aa 866996 ros-jazzy-robotiq-driver-dbgsym_1.3.0-125-gc3e23b8-2026.12.02.12.25_amd64.ddeb
+ db1b9a2f43cdb58a0c3a18fbf901047fe87138b1 21323 ros-jazzy-robotiq-driver_1.3.0-125-gc3e23b8-2026.12.02.12.25_amd64.buildinfo
+ 9726a3382005466af52b2230a2d47780047988d5 133166 ros-jazzy-robotiq-driver_1.3.0-125-gc3e23b8-2026.12.02.12.25_amd64.deb
+Checksums-Sha256:
+ a10ab220bc155e63e90a0089a34e540a0c601c544957bfcb0fca9eb63b49b7ab 866996 ros-jazzy-robotiq-driver-dbgsym_1.3.0-125-gc3e23b8-2026.12.02.12.25_amd64.ddeb
+ 5718580dcab52faf50046b69d2325ad34036c97bea5d76fb813bfb74ac82e569 21323 ros-jazzy-robotiq-driver_1.3.0-125-gc3e23b8-2026.12.02.12.25_amd64.buildinfo
+ 2887f5d81a27e2f01918f9f73d6e904a6225ac3f5e359771c24d7c114615c6b9 133166 ros-jazzy-robotiq-driver_1.3.0-125-gc3e23b8-2026.12.02.12.25_amd64.deb
+Files:
+ ad5091d766ad956c1709a09f387d24b7 866996 debug optional ros-jazzy-robotiq-driver-dbgsym_1.3.0-125-gc3e23b8-2026.12.02.12.25_amd64.ddeb
+ b87ae4b1a674c189e99c2169c50d0c16 21323 misc optional ros-jazzy-robotiq-driver_1.3.0-125-gc3e23b8-2026.12.02.12.25_amd64.buildinfo
+ 0dce5d86cc70bb920cabeaba587f8327 133166 misc optional ros-jazzy-robotiq-driver_1.3.0-125-gc3e23b8-2026.12.02.12.25_amd64.deb
