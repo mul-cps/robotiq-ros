@@ -1,0 +1,29 @@
+Format: 1.8
+Date: Tue, 24 Nov 2026 00:00:00 -0000
+Source: ros-lyrical-robotiq-controllers
+Binary: ros-lyrical-robotiq-controllers
+Built-For-Profiles: derivative.ubuntu noudeb
+Architecture: amd64
+Version: 1.3.0-134-g0a3d477-2026.12.16.08.27
+Distribution: resolute
+Urgency: high
+Maintainer: "Robotiq" <ros@robotiq.com>
+Changed-By: "Robotiq" <ros@robotiq.com>
+Description:
+ ros-lyrical-robotiq-controllers - Controllers for the Robotiq gripper.
+Changes:
+ ros-lyrical-robotiq-controllers (1.3.0-134-g0a3d477-2026.12.16.08.27) resolute; urgency=high
+ .
+   * First release on the ROS build farm. Earlier releases: https://github.com/robotiq/robotiq-ros/releases
+Checksums-Sha1:
+ 20baa7e8393539c8c1a723ead2167d14849dbdd6 3406052 ros-lyrical-robotiq-controllers-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.27_amd64.ddeb
+ 73f39bbfa2ab763d8de6f239da2702c7679ef18d 23343 ros-lyrical-robotiq-controllers_1.3.0-134-g0a3d477-2026.12.16.08.27_amd64.buildinfo
+ 092c2dce7bb926cecb81f7cca981de9fffce04a2 210128 ros-lyrical-robotiq-controllers_1.3.0-134-g0a3d477-2026.12.16.08.27_amd64.deb
+Checksums-Sha256:
+ c4bbab0ae2bf43406a8cd3e6c160d98e06beab31c8519289a135161ab0665ada 3406052 ros-lyrical-robotiq-controllers-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.27_amd64.ddeb
+ e8b3ee85082539f773ffdac9587c2afa5dde46a7667429b4db605c1613dfe581 23343 ros-lyrical-robotiq-controllers_1.3.0-134-g0a3d477-2026.12.16.08.27_amd64.buildinfo
+ 21800593f89ceb45884d41fda4cc2caf30df3c61f7505e2345b9f0e2aef507e5 210128 ros-lyrical-robotiq-controllers_1.3.0-134-g0a3d477-2026.12.16.08.27_amd64.deb
+Files:
+ 5a93bf5d54af7e8b43a146ed1caf63b1 3406052 debug optional ros-lyrical-robotiq-controllers-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.27_amd64.ddeb
+ e3dc702aea55be1642b037eb00cedb36 23343 misc optional ros-lyrical-robotiq-controllers_1.3.0-134-g0a3d477-2026.12.16.08.27_amd64.buildinfo
+ 59e1acc776cf9746cfc35a881a19fb04 210128 misc optional ros-lyrical-robotiq-controllers_1.3.0-134-g0a3d477-2026.12.16.08.27_amd64.deb

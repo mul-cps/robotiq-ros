@@ -1,0 +1,29 @@
+Format: 1.8
+Date: Tue, 24 Nov 2026 00:00:00 -0000
+Source: ros-lyrical-robotiq-driver
+Binary: ros-lyrical-robotiq-driver
+Built-For-Profiles: derivative.ubuntu noudeb
+Architecture: amd64
+Version: 1.3.0-134-g0a3d477-2026.12.16.08.26
+Distribution: resolute
+Urgency: high
+Maintainer: "Robotiq" <ros@robotiq.com>
+Changed-By: "Robotiq" <ros@robotiq.com>
+Description:
+ ros-lyrical-robotiq-driver - ROS2 driver package for the Robotiq gripper.
+Changes:
+ ros-lyrical-robotiq-driver (1.3.0-134-g0a3d477-2026.12.16.08.26) resolute; urgency=high
+ .
+   * First release on the ROS build farm. Earlier releases: https://github.com/robotiq/robotiq-ros/releases
+Checksums-Sha1:
+ b222ce646f5a8ca6ea34b8fff67427e1de0e21fb 978226 ros-lyrical-robotiq-driver-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.26_amd64.ddeb
+ a8c78dfd4bf6c8c3a1611443a09cc796232a68f7 22381 ros-lyrical-robotiq-driver_1.3.0-134-g0a3d477-2026.12.16.08.26_amd64.buildinfo
+ 38a51548ea8b8fd24691d91878132399414636f3 147652 ros-lyrical-robotiq-driver_1.3.0-134-g0a3d477-2026.12.16.08.26_amd64.deb
+Checksums-Sha256:
+ 4474c77058da8117fe5bab8ed07506c877e9e240f367f00d9d9b77ad3dc7d4f0 978226 ros-lyrical-robotiq-driver-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.26_amd64.ddeb
+ 1e8a7647da33f853bee0c7fcf112c263a41af282f68a11dc495a7984b02fedae 22381 ros-lyrical-robotiq-driver_1.3.0-134-g0a3d477-2026.12.16.08.26_amd64.buildinfo
+ fac37b45b3dbfa43c8059582c8c26a75d792ae37898b2b3599926fbe559ff7c8 147652 ros-lyrical-robotiq-driver_1.3.0-134-g0a3d477-2026.12.16.08.26_amd64.deb
+Files:
+ 11851959917f7b71520ec3aa246c2c51 978226 debug optional ros-lyrical-robotiq-driver-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.26_amd64.ddeb
+ 5633525f83ee92a3b86958a8f39622a7 22381 misc optional ros-lyrical-robotiq-driver_1.3.0-134-g0a3d477-2026.12.16.08.26_amd64.buildinfo
+ c1db8e0d705f5e6b41c0c82fb3c4b6c7 147652 misc optional ros-lyrical-robotiq-driver_1.3.0-134-g0a3d477-2026.12.16.08.26_amd64.deb
