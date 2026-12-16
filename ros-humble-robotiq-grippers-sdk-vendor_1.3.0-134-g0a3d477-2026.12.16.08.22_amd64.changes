@@ -1,0 +1,26 @@
+Format: 1.8
+Date: Tue, 24 Nov 2026 00:00:00 -0000
+Source: ros-humble-robotiq-grippers-sdk-vendor
+Binary: ros-humble-robotiq-grippers-sdk-vendor
+Built-For-Profiles: noudeb
+Architecture: amd64
+Version: 1.3.0-134-g0a3d477-2026.12.16.08.22
+Distribution: jammy
+Urgency: high
+Maintainer: "Robotiq" <ros@robotiq.com>
+Changed-By: "Robotiq" <ros@robotiq.com>
+Description:
+ ros-humble-robotiq-grippers-sdk-vendor - Builds the Robotiq grippers C++ SDK (github.com/robotiq/robotiq-s
+Changes:
+ ros-humble-robotiq-grippers-sdk-vendor (1.3.0-134-g0a3d477-2026.12.16.08.22) jammy; urgency=high
+ .
+   * Builds robotiq-sdk v3.2.0.
+Checksums-Sha1:
+ 372fa437bd17ed990fb04ef58a075a9a45d1dfa6 9791 ros-humble-robotiq-grippers-sdk-vendor_1.3.0-134-g0a3d477-2026.12.16.08.22_amd64.buildinfo
+ 1bea5ba8896760f67950720ff005a59eddedd9a8 124262 ros-humble-robotiq-grippers-sdk-vendor_1.3.0-134-g0a3d477-2026.12.16.08.22_amd64.deb
+Checksums-Sha256:
+ c381fc478763c47a5ccb1fe94e6476470d6f8e234af86d5c1d64f8d1422d979d 9791 ros-humble-robotiq-grippers-sdk-vendor_1.3.0-134-g0a3d477-2026.12.16.08.22_amd64.buildinfo
+ c55f781d6eac886ad356c1c8bbced212dde41908bf29e5d4d3345fbf76270803 124262 ros-humble-robotiq-grippers-sdk-vendor_1.3.0-134-g0a3d477-2026.12.16.08.22_amd64.deb
+Files:
+ 22ce81e348c802dd3280999340045427 9791 misc optional ros-humble-robotiq-grippers-sdk-vendor_1.3.0-134-g0a3d477-2026.12.16.08.22_amd64.buildinfo
+ eba4247817c5e766c781ce3fc92eab09 124262 misc optional ros-humble-robotiq-grippers-sdk-vendor_1.3.0-134-g0a3d477-2026.12.16.08.22_amd64.deb

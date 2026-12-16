@@ -1,0 +1,29 @@
+Format: 1.8
+Date: Tue, 24 Nov 2026 00:00:00 -0000
+Source: ros-humble-robotiq-tsf
+Binary: ros-humble-robotiq-tsf
+Built-For-Profiles: noudeb
+Architecture: amd64
+Version: 1.3.0-134-g0a3d477-2026.12.16.08.32
+Distribution: jammy
+Urgency: high
+Maintainer: "Robotiq" <ros@robotiq.com>
+Changed-By: "Robotiq" <ros@robotiq.com>
+Description:
+ ros-humble-robotiq-tsf - ROS 2 tactile sensing package for the Robotiq TSF-85 (Humble, Jaz
+Changes:
+ ros-humble-robotiq-tsf (1.3.0-134-g0a3d477-2026.12.16.08.32) jammy; urgency=high
+ .
+   * First release on the ROS build farm. Earlier releases: https://github.com/robotiq/robotiq-ros/releases
+Checksums-Sha1:
+ e252437db36047e2f07ea3c04335bcb4cb1f3e96 5699994 ros-humble-robotiq-tsf-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.32_amd64.ddeb
+ fcff81013bde884c635402a075d0836c87ffd825 16711 ros-humble-robotiq-tsf_1.3.0-134-g0a3d477-2026.12.16.08.32_amd64.buildinfo
+ ef0b23c03c176af086ea7b3c6cbcc4e288114484 327942 ros-humble-robotiq-tsf_1.3.0-134-g0a3d477-2026.12.16.08.32_amd64.deb
+Checksums-Sha256:
+ 670b5c40194cce420c5370a703416f0db7b52c8eb53c869a173881dd027d6254 5699994 ros-humble-robotiq-tsf-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.32_amd64.ddeb
+ 0ab64b8bcf454aac8f486ea0fcecccf556a2a1d18ca09b533b0584106221d89f 16711 ros-humble-robotiq-tsf_1.3.0-134-g0a3d477-2026.12.16.08.32_amd64.buildinfo
+ 06587c7995eaef6d99d18c82ac571c245c8be7e94cd1284fc633e62f03ba7676 327942 ros-humble-robotiq-tsf_1.3.0-134-g0a3d477-2026.12.16.08.32_amd64.deb
+Files:
+ c1aeee45e696abf2fed168b54e199f6e 5699994 debug optional ros-humble-robotiq-tsf-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.32_amd64.ddeb
+ 06a8e98967b0200f87dfdbcd5e490229 16711 misc optional ros-humble-robotiq-tsf_1.3.0-134-g0a3d477-2026.12.16.08.32_amd64.buildinfo
+ f4c82d51010e200641a1d4e34fa7573d 327942 misc optional ros-humble-robotiq-tsf_1.3.0-134-g0a3d477-2026.12.16.08.32_amd64.deb

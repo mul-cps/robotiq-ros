@@ -1,0 +1,29 @@
+Format: 1.8
+Date: Tue, 24 Nov 2026 00:00:00 -0000
+Source: ros-humble-robotiq-controllers
+Binary: ros-humble-robotiq-controllers
+Built-For-Profiles: noudeb
+Architecture: amd64
+Version: 1.3.0-134-g0a3d477-2026.12.16.08.29
+Distribution: jammy
+Urgency: high
+Maintainer: "Robotiq" <ros@robotiq.com>
+Changed-By: "Robotiq" <ros@robotiq.com>
+Description:
+ ros-humble-robotiq-controllers - Controllers for the Robotiq gripper.
+Changes:
+ ros-humble-robotiq-controllers (1.3.0-134-g0a3d477-2026.12.16.08.29) jammy; urgency=high
+ .
+   * First release on the ROS build farm. Earlier releases: https://github.com/robotiq/robotiq-ros/releases
+Checksums-Sha1:
+ c3a07da24ba4464ef450458cc14ca20a6e2fc70d 2808158 ros-humble-robotiq-controllers-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.29_amd64.ddeb
+ 8ba5cbc3ef06690db98561d2ccfb2df749b6897e 19177 ros-humble-robotiq-controllers_1.3.0-134-g0a3d477-2026.12.16.08.29_amd64.buildinfo
+ 01084f60d89ef8997a108ca08309e44449b4e6ea 171686 ros-humble-robotiq-controllers_1.3.0-134-g0a3d477-2026.12.16.08.29_amd64.deb
+Checksums-Sha256:
+ cdf58b76118ff47e8f5039dcfecef9531cb26f3ce8857c8b0a7926128a0b7f74 2808158 ros-humble-robotiq-controllers-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.29_amd64.ddeb
+ 699584aefbb4d4830d2ab15643b4e8696850d00ec9e0a57e68e3ff28644ef476 19177 ros-humble-robotiq-controllers_1.3.0-134-g0a3d477-2026.12.16.08.29_amd64.buildinfo
+ 2418a2f65c1fd11a596c12557d44b8f96846929a2aafeb015cc0e32cbac30a95 171686 ros-humble-robotiq-controllers_1.3.0-134-g0a3d477-2026.12.16.08.29_amd64.deb
+Files:
+ 9cb695280712ebbacdd744e6f35734fa 2808158 debug optional ros-humble-robotiq-controllers-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.29_amd64.ddeb
+ f9ab882c8612214c32197510464e8343 19177 misc optional ros-humble-robotiq-controllers_1.3.0-134-g0a3d477-2026.12.16.08.29_amd64.buildinfo
+ 78d96e60cc5ba980e92081084499d474 171686 misc optional ros-humble-robotiq-controllers_1.3.0-134-g0a3d477-2026.12.16.08.29_amd64.deb
