@@ -1,0 +1,29 @@
+Format: 1.8
+Date: Tue, 24 Nov 2026 00:00:00 -0000
+Source: ros-jazzy-robotiq-tsf
+Binary: ros-jazzy-robotiq-tsf
+Built-For-Profiles: noudeb
+Architecture: amd64
+Version: 1.3.0-134-g0a3d477-2026.12.16.08.39
+Distribution: noble
+Urgency: high
+Maintainer: "Robotiq" <ros@robotiq.com>
+Changed-By: "Robotiq" <ros@robotiq.com>
+Description:
+ ros-jazzy-robotiq-tsf - ROS 2 tactile sensing package for the Robotiq TSF-85 (Humble, Jaz
+Changes:
+ ros-jazzy-robotiq-tsf (1.3.0-134-g0a3d477-2026.12.16.08.39) noble; urgency=high
+ .
+   * First release on the ROS build farm. Earlier releases: https://github.com/robotiq/robotiq-ros/releases
+Checksums-Sha1:
+ 98e657d0ef5e4e10fe11d61bbf8b52ef76d41b9e 6469880 ros-jazzy-robotiq-tsf-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.39_amd64.ddeb
+ a173d3ee1215f4e9c8f85ec7129dc8765147ccd0 18218 ros-jazzy-robotiq-tsf_1.3.0-134-g0a3d477-2026.12.16.08.39_amd64.buildinfo
+ f69b1e7905b944208ec6d84fe80df34187230adb 404872 ros-jazzy-robotiq-tsf_1.3.0-134-g0a3d477-2026.12.16.08.39_amd64.deb
+Checksums-Sha256:
+ 3275b75d3df0eeb32354e80c9c16926297122ca1f81306ff175c8d40b27815de 6469880 ros-jazzy-robotiq-tsf-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.39_amd64.ddeb
+ dc0a43b8db854516132817ed4f77a3820e49961c65d2170795759ae39411cb82 18218 ros-jazzy-robotiq-tsf_1.3.0-134-g0a3d477-2026.12.16.08.39_amd64.buildinfo
+ b5e3e24d04fdd4bb085350555a7185d845f8382a2ee9aee5f7090992b9b6a42c 404872 ros-jazzy-robotiq-tsf_1.3.0-134-g0a3d477-2026.12.16.08.39_amd64.deb
+Files:
+ ee2f84cce0a2c5d0585d85e8f914c551 6469880 debug optional ros-jazzy-robotiq-tsf-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.39_amd64.ddeb
+ 6dbf74ff2fdf778498464eea7273f934 18218 misc optional ros-jazzy-robotiq-tsf_1.3.0-134-g0a3d477-2026.12.16.08.39_amd64.buildinfo
+ bdd5ad507e0b44b25a8dd29188125c81 404872 misc optional ros-jazzy-robotiq-tsf_1.3.0-134-g0a3d477-2026.12.16.08.39_amd64.deb

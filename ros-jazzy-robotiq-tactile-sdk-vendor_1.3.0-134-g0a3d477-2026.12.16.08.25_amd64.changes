@@ -1,0 +1,29 @@
+Format: 1.8
+Date: Tue, 24 Nov 2026 00:00:00 -0000
+Source: ros-jazzy-robotiq-tactile-sdk-vendor
+Binary: ros-jazzy-robotiq-tactile-sdk-vendor
+Built-For-Profiles: noudeb
+Architecture: amd64
+Version: 1.3.0-134-g0a3d477-2026.12.16.08.25
+Distribution: noble
+Urgency: high
+Maintainer: "Robotiq" <ros@robotiq.com>
+Changed-By: "Robotiq" <ros@robotiq.com>
+Description:
+ ros-jazzy-robotiq-tactile-sdk-vendor - Builds the Robotiq tactile sensors C++ SDK (github.com/robotiq/ro
+Changes:
+ ros-jazzy-robotiq-tactile-sdk-vendor (1.3.0-134-g0a3d477-2026.12.16.08.25) noble; urgency=high
+ .
+   * Builds robotiq-sdk v3.2.0, whose TSF-85 SDK uses the grippers' serial transport instead of libserialport. The ``libserialport-dev`` dependency is gone, so the package also installs on RHEL 8.
+Checksums-Sha1:
+ 7cbaccfdf910276a790f8c2496ce9434584e69c3 178394 ros-jazzy-robotiq-tactile-sdk-vendor-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.25_amd64.ddeb
+ 1a1ea758f8e48844fce009077a6a8c157850a862 10453 ros-jazzy-robotiq-tactile-sdk-vendor_1.3.0-134-g0a3d477-2026.12.16.08.25_amd64.buildinfo
+ 13d2ddc30d8239fafc3b2489c3896f5e65200b2f 40916 ros-jazzy-robotiq-tactile-sdk-vendor_1.3.0-134-g0a3d477-2026.12.16.08.25_amd64.deb
+Checksums-Sha256:
+ 72c4ae41d48fa3f77995ca3877c46e6fec947da70cf9ae1b5b1b34176129e7e1 178394 ros-jazzy-robotiq-tactile-sdk-vendor-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.25_amd64.ddeb
+ 8860285b224ab17be73da341e4c06eb9c012a04db86085c52675d0bf8d3bac8b 10453 ros-jazzy-robotiq-tactile-sdk-vendor_1.3.0-134-g0a3d477-2026.12.16.08.25_amd64.buildinfo
+ 7fabbdfbbc055b8fc551d43fa1f47119de8963e30fcd48e304a0005fb4b78862 40916 ros-jazzy-robotiq-tactile-sdk-vendor_1.3.0-134-g0a3d477-2026.12.16.08.25_amd64.deb
+Files:
+ 4ce9fe1bd6ce1e1c1ae0fce7eef2cbe9 178394 debug optional ros-jazzy-robotiq-tactile-sdk-vendor-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.25_amd64.ddeb
+ dd3dcaa89fdbecbe2de730775c3f2f3d 10453 misc optional ros-jazzy-robotiq-tactile-sdk-vendor_1.3.0-134-g0a3d477-2026.12.16.08.25_amd64.buildinfo
+ 6a32f1f93376bf04c32e444cb559b15c 40916 misc optional ros-jazzy-robotiq-tactile-sdk-vendor_1.3.0-134-g0a3d477-2026.12.16.08.25_amd64.deb

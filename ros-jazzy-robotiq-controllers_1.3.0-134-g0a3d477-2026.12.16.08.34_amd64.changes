@@ -1,0 +1,29 @@
+Format: 1.8
+Date: Tue, 24 Nov 2026 00:00:00 -0000
+Source: ros-jazzy-robotiq-controllers
+Binary: ros-jazzy-robotiq-controllers
+Built-For-Profiles: noudeb
+Architecture: amd64
+Version: 1.3.0-134-g0a3d477-2026.12.16.08.34
+Distribution: noble
+Urgency: high
+Maintainer: "Robotiq" <ros@robotiq.com>
+Changed-By: "Robotiq" <ros@robotiq.com>
+Description:
+ ros-jazzy-robotiq-controllers - Controllers for the Robotiq gripper.
+Changes:
+ ros-jazzy-robotiq-controllers (1.3.0-134-g0a3d477-2026.12.16.08.34) noble; urgency=high
+ .
+   * First release on the ROS build farm. Earlier releases: https://github.com/robotiq/robotiq-ros/releases
+Checksums-Sha1:
+ d14496d3d6d8fa997a0515fc43f4385d2c8f3b49 3254566 ros-jazzy-robotiq-controllers-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.34_amd64.ddeb
+ 48257de2efe8a92fb83ef1e25c08808edbd8c71e 22476 ros-jazzy-robotiq-controllers_1.3.0-134-g0a3d477-2026.12.16.08.34_amd64.buildinfo
+ 6f6856951b9bc8b6463257423d6d7698df257c95 197330 ros-jazzy-robotiq-controllers_1.3.0-134-g0a3d477-2026.12.16.08.34_amd64.deb
+Checksums-Sha256:
+ fb6fd9f55f21be77498e71466e0e60e931be0954f0d54be15950c6894a29293c 3254566 ros-jazzy-robotiq-controllers-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.34_amd64.ddeb
+ 4ff219a0ce4a8a5c63eaaa118664b601712fa795a7c1dcb49a2efa2cf5606f71 22476 ros-jazzy-robotiq-controllers_1.3.0-134-g0a3d477-2026.12.16.08.34_amd64.buildinfo
+ b2ada99254c10c95ff0f492aba050006d1e5228cb632a41beeb8adee3ac6dc9e 197330 ros-jazzy-robotiq-controllers_1.3.0-134-g0a3d477-2026.12.16.08.34_amd64.deb
+Files:
+ 4af8266e4b54f012e7da96720dffba97 3254566 debug optional ros-jazzy-robotiq-controllers-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.34_amd64.ddeb
+ dbe0dd63d0c7b9c6eb2427ca71d43336 22476 misc optional ros-jazzy-robotiq-controllers_1.3.0-134-g0a3d477-2026.12.16.08.34_amd64.buildinfo
+ 0d01bf8b0884810dd59c19558e413db3 197330 misc optional ros-jazzy-robotiq-controllers_1.3.0-134-g0a3d477-2026.12.16.08.34_amd64.deb

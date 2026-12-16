@@ -1,0 +1,29 @@
+Format: 1.8
+Date: Tue, 24 Nov 2026 00:00:00 -0000
+Source: ros-jazzy-robotiq-msgs
+Binary: ros-jazzy-robotiq-msgs
+Built-For-Profiles: noudeb
+Architecture: amd64
+Version: 1.3.0-134-g0a3d477-2026.12.16.08.24
+Distribution: noble
+Urgency: high
+Maintainer: "Robotiq" <ros@robotiq.com>
+Changed-By: "Robotiq" <ros@robotiq.com>
+Description:
+ ros-jazzy-robotiq-msgs - Messages for the Robotiq gripper driver and controllers.
+Changes:
+ ros-jazzy-robotiq-msgs (1.3.0-134-g0a3d477-2026.12.16.08.24) noble; urgency=high
+ .
+   * First release on the ROS build farm. Earlier releases: https://github.com/robotiq/robotiq-ros/releases
+Checksums-Sha1:
+ bc2d961fed09dffeb8bebb703f65362d0ed5f27d 185238 ros-jazzy-robotiq-msgs-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.24_amd64.ddeb
+ c90036f0483fd580101c5e25165182a557331ae0 15618 ros-jazzy-robotiq-msgs_1.3.0-134-g0a3d477-2026.12.16.08.24_amd64.buildinfo
+ 6440e140f35a4e0c2826679e137cc6573793142e 46786 ros-jazzy-robotiq-msgs_1.3.0-134-g0a3d477-2026.12.16.08.24_amd64.deb
+Checksums-Sha256:
+ 4bf02b6865f3593c35744297a045a3e488da35697274f455fad429ee2788a3bc 185238 ros-jazzy-robotiq-msgs-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.24_amd64.ddeb
+ 5d96a19e86d93d37e804f54295e91a952e767f09e44ddba94340a3d09a0db9ed 15618 ros-jazzy-robotiq-msgs_1.3.0-134-g0a3d477-2026.12.16.08.24_amd64.buildinfo
+ 7884fe5a41f6403b3dbe84a2417c1e0ba2fb17fbe404f1ee3455790944face71 46786 ros-jazzy-robotiq-msgs_1.3.0-134-g0a3d477-2026.12.16.08.24_amd64.deb
+Files:
+ 5429d242fc0cccaa7d8a9519eba5cf30 185238 debug optional ros-jazzy-robotiq-msgs-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.24_amd64.ddeb
+ 9754176621238bcde29a200d1e200c7b 15618 misc optional ros-jazzy-robotiq-msgs_1.3.0-134-g0a3d477-2026.12.16.08.24_amd64.buildinfo
+ d4f598f1a2fdb46f320db54d132215aa 46786 misc optional ros-jazzy-robotiq-msgs_1.3.0-134-g0a3d477-2026.12.16.08.24_amd64.deb

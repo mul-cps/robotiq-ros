@@ -1,0 +1,272 @@
+Package: ros-jazzy-robotiq-controllers-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 1.3.0-134-g0a3d477-2026.12.16.08.34
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-jazzy-robotiq-controllers
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 3533
+Depends: ros-jazzy-robotiq-controllers (= 1.3.0-134-g0a3d477-2026.12.16.08.34)
+Filename: ./ros-jazzy-robotiq-controllers-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.34_amd64.ddeb
+Size: 3254566
+MD5sum: 4af8266e4b54f012e7da96720dffba97
+SHA1: d14496d3d6d8fa997a0515fc43f4385d2c8f3b49
+SHA256: fb6fd9f55f21be77498e71466e0e60e931be0954f0d54be15950c6894a29293c
+SHA512: 7f5cac924b3f419f3537a6200606f5920fcb3a8d174a67192d258224894fefd203b68879c007f44d13daed94b4b75c6f0d1a8fa9d0f675d822bd1d7211251222
+Description: debug symbols for ros-jazzy-robotiq-controllers
+Build-Ids: ad66a5d9f8eef842ba27c18f0442490220674433
+
+Package: ros-jazzy-robotiq-controllers
+Architecture: amd64
+Version: 1.3.0-134-g0a3d477-2026.12.16.08.34
+Priority: optional
+Section: misc
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 755
+Depends: libc6 (>= 2.34), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libfmt9 (>= 9.1.0+ds1), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), libtinyxml2-10 (>= 10.0.0), ros-jazzy-controller-interface, ros-jazzy-hardware-interface, ros-jazzy-parallel-gripper-controller, ros-jazzy-rclcpp-action, ros-jazzy-realtime-tools, ros-jazzy-robotiq-driver, ros-jazzy-robotiq-msgs, ros-jazzy-sensor-msgs, ros-jazzy-std-srvs, ros-jazzy-tinyxml2-vendor
+Filename: ./ros-jazzy-robotiq-controllers_1.3.0-134-g0a3d477-2026.12.16.08.34_amd64.deb
+Size: 197330
+MD5sum: 0d01bf8b0884810dd59c19558e413db3
+SHA1: 6f6856951b9bc8b6463257423d6d7698df257c95
+SHA256: b2ada99254c10c95ff0f492aba050006d1e5228cb632a41beeb8adee3ac6dc9e
+SHA512: 21f2e0a2115fd6f2ead3b49f3834e3e694fd8d00b072374f849ae94a9381d227869d62c14d3cee1c91206b824cec4fe703b9ac2c80c2532f458c39f7194a1c47
+Homepage: https://index.ros.org/p/robotiq_controllers/#jazzy
+Description: Controllers for the Robotiq gripper.
+
+Package: ros-jazzy-robotiq-description
+Architecture: amd64
+Version: 1.3.0-134-g0a3d477-2026.12.16.08.38
+Priority: optional
+Section: misc
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 20948
+Depends: ros-jazzy-joint-state-broadcaster, ros-jazzy-joint-state-publisher-gui, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-parallel-gripper-controller, ros-jazzy-robot-state-publisher, ros-jazzy-robotiq-controllers, ros-jazzy-ros2-control, ros-jazzy-rviz2, ros-jazzy-urdf, ros-jazzy-xacro
+Filename: ./ros-jazzy-robotiq-description_1.3.0-134-g0a3d477-2026.12.16.08.38_amd64.deb
+Size: 4935674
+MD5sum: 042313064e81ae576b62d4fc6ab34376
+SHA1: 4b360491c24d47eb24ab66a897b84cd28bb9f82e
+SHA256: 8a893e6b5b013f8f2e71014dc72e442299893f16a11746c81b469ec0447d8c11
+SHA512: 2d217babd7338c4690e72a783c2bf978476a12a876066f9cf46bfa6ec24617ae2858049c23988336402a392e3e0d6434170e63c2916f4c763c4f162c877e8677
+Homepage: https://index.ros.org/p/robotiq_description/#jazzy
+Description: URDF and xacro description package for the Robotiq gripper.
+
+Package: ros-jazzy-robotiq-driver-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 1.3.0-134-g0a3d477-2026.12.16.08.27
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-jazzy-robotiq-driver
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 992
+Depends: ros-jazzy-robotiq-driver (= 1.3.0-134-g0a3d477-2026.12.16.08.27)
+Filename: ./ros-jazzy-robotiq-driver-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.27_amd64.ddeb
+Size: 888732
+MD5sum: d31d15dd18c8735258ee79a2a3f1a205
+SHA1: 2f5bcddf440ff49b0d527f085f58c7d2b6e4cd72
+SHA256: b2aa94e5f833e3bb166a969258b89f9b22801e4719bfc7497fd922e1d7d39714
+SHA512: 11686591a6d24c3737486b058339abd4de21dff23b9252ca483904dd5613b94a78095f4ccd47188d5111de3e68f93994e57e32119ea9f28fdb497bc1e2104aef
+Description: debug symbols for ros-jazzy-robotiq-driver
+Build-Ids: 784c13678894a41c7e8c771bc50c5688d7ce6f1d
+
+Package: ros-jazzy-robotiq-driver
+Architecture: amd64
+Version: 1.3.0-134-g0a3d477-2026.12.16.08.27
+Priority: optional
+Section: misc
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 488
+Depends: libc6 (>= 2.38), libconsole-bridge1.0 (>= 1.0.1+dfsg2), libfmt9 (>= 9.1.0+ds1), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-hardware-interface, ros-jazzy-lifecycle-msgs, ros-jazzy-pluginlib, ros-jazzy-rclcpp, ros-jazzy-rclcpp-lifecycle, ros-jazzy-robotiq-grippers-sdk-vendor
+Filename: ./ros-jazzy-robotiq-driver_1.3.0-134-g0a3d477-2026.12.16.08.27_amd64.deb
+Size: 137798
+MD5sum: 1ed18a88682e1eb87c7ee1da0a1717e3
+SHA1: 162897b6de401254d7739e9df9cb8da07d36d5c9
+SHA256: 80d7db83678ef7298d8f8e1a6fe4a18fd82bc2271c3123ea54c3dd9464343eea
+SHA512: fe6369637734371f10e9e779c1c78834626905bcee5d5c6698eb78b890ea05640e92933117889b961b97746b9de001acce881f5e1b80f9c8c2a2f1a815fbc067
+Homepage: https://index.ros.org/p/robotiq_driver/#jazzy
+Description: ROS2 driver package for the Robotiq gripper.
+
+Package: ros-jazzy-robotiq-grippers-sdk-vendor
+Architecture: amd64
+Version: 1.3.0-134-g0a3d477-2026.12.16.08.23
+Priority: optional
+Section: misc
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 658
+Filename: ./ros-jazzy-robotiq-grippers-sdk-vendor_1.3.0-134-g0a3d477-2026.12.16.08.23_amd64.deb
+Size: 126522
+MD5sum: cefd426c105ce4e9dacc2b4e1025a113
+SHA1: 1e8bae4b3412c05820b4dadaaabb4c03f99cdf01
+SHA256: 6b52b44e2aa66fef3fe2159ded706e9a75b45b97cc1d1bba1204c9c0eb94a03b
+SHA512: de8a9b591d990cedec1da787d3f65916d7618bff299ab3fecc8780d875792f31d9e2073d873eee427f0df69ce2431036d914443cbd212a7673ca4a90d22e3adb
+Homepage: https://github.com/robotiq/robotiq-sdk/tree/main/grippers
+Description: Builds the Robotiq grippers C++ SDK (github.com/robotiq/robotiq-sdk, grippers/) at a pinned version, for the ROS packages that use it.
+
+Package: ros-jazzy-robotiq-hardware-tests-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 1.3.0-134-g0a3d477-2026.12.16.08.37
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-jazzy-robotiq-hardware-tests
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 189
+Depends: ros-jazzy-robotiq-hardware-tests (= 1.3.0-134-g0a3d477-2026.12.16.08.37)
+Filename: ./ros-jazzy-robotiq-hardware-tests-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.37_amd64.ddeb
+Size: 170062
+MD5sum: 4fa8d2780dec2aab399b90d8a626af30
+SHA1: 3272337d3ef8bb41124be8d191c8c271caec296d
+SHA256: 8fb7d1816eccef367ae3df6b50e97fd9bcc52840ab904ae5e88aa8dd021a8b2c
+SHA512: 6b8152eb12e11ba38f1eb1327a5498394c1321a1ed22364e9d9e171a5456098cb0ba314903a9c5266aed010f4f8981f22570d96b858bde520ae18d1e25b6315c
+Description: debug symbols for ros-jazzy-robotiq-hardware-tests
+Build-Ids: 5fea7a59f305875ca150d3600e5b0a6ed02ef183
+
+Package: ros-jazzy-robotiq-hardware-tests
+Architecture: amd64
+Version: 1.3.0-134-g0a3d477-2026.12.16.08.37
+Priority: optional
+Section: misc
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 79
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1), ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-robotiq-driver
+Filename: ./ros-jazzy-robotiq-hardware-tests_1.3.0-134-g0a3d477-2026.12.16.08.37_amd64.deb
+Size: 16428
+MD5sum: 14c9279df142a3df81a2a49d45ec1dde
+SHA1: cd97a5fee4c0dcb6f9a6785e61d90e3c10761ebd
+SHA256: 5640dd6947554b03e4ddcd91865df76db576356118e88b5a3ff6a43542005b0e
+SHA512: ba2d26e3ecfa7d52979b8e9d3c2b8536713f6714939db1b0abcefca6ed61f8f0712ea8596cfdcd60d4caee83ea100b284c4f40c98b4d826fb512415d82c5a827
+Homepage: https://index.ros.org/p/robotiq_hardware_tests/#jazzy
+Description: ROS2 driver for the Robotiq gripper.
+
+Package: ros-jazzy-robotiq-msgs-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 1.3.0-134-g0a3d477-2026.12.16.08.24
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-jazzy-robotiq-msgs
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 274
+Depends: ros-jazzy-robotiq-msgs (= 1.3.0-134-g0a3d477-2026.12.16.08.24)
+Filename: ./ros-jazzy-robotiq-msgs-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.24_amd64.ddeb
+Size: 185238
+MD5sum: 5429d242fc0cccaa7d8a9519eba5cf30
+SHA1: bc2d961fed09dffeb8bebb703f65362d0ed5f27d
+SHA256: 4bf02b6865f3593c35744297a045a3e488da35697274f455fad429ee2788a3bc
+SHA512: 1753b85ed4d9beb03f7377ff88fbace2235e583b31f08cc181553e5ea63e8482015ac742ef379a39bfe67ca57d77a079ec08537f40920e70c79e5b1ec8c4293b
+Description: debug symbols for ros-jazzy-robotiq-msgs
+Build-Ids: 00b18d38f47926b6a4a4e176524feccb47b4dbbb 1ee6c1c6ac85caea836614ffc4d9ebf368dbe3db 205b1c74b0de394fa9601897cbe8a8c7aab68bdc 46b29fabadc54546b11a8c73ef84edb2fd40858f 47bcbeaf2e089c512774b5a283e7faa615119c61 47cb229483580fc87cbb82fb132cd83190267751 4ee8c35928fc0753562fb576eb45800a0909529e 672c34fee98d280c303af501eaaa2d7ffa4587d0 7cd73b6221fc10c890b609c4e2cf41b9c2d643fa 7d51afbe9c658ef265a785d715e42adb9baaa5d4 c0378fd197f1ec63b0db78c6c27b4ac95f50d99f
+
+Package: ros-jazzy-robotiq-msgs
+Architecture: amd64
+Version: 1.3.0-134-g0a3d477-2026.12.16.08.24
+Priority: optional
+Section: misc
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 496
+Depends: libc6 (>= 2.4), libgcc-s1 (>= 3.3.1), libpython3.12t64 (>= 3.12.1), libstdc++6 (>= 5.2), ros-jazzy-fastcdr, ros-jazzy-rosidl-default-runtime, ros-jazzy-std-msgs
+Filename: ./ros-jazzy-robotiq-msgs_1.3.0-134-g0a3d477-2026.12.16.08.24_amd64.deb
+Size: 46786
+MD5sum: d4f598f1a2fdb46f320db54d132215aa
+SHA1: 6440e140f35a4e0c2826679e137cc6573793142e
+SHA256: 7884fe5a41f6403b3dbe84a2417c1e0ba2fb17fbe404f1ee3455790944face71
+SHA512: c4032fe17851c59e142207e3486c97625c50272a8998d170a77a4efa8ec9d7707d97c05a9ce9dc219449c4d6f6032f14ee3ce9b14106f88edb5ea24426d572d9
+Homepage: https://index.ros.org/p/robotiq_msgs/#jazzy
+Description: Messages for the Robotiq gripper driver and controllers.
+
+Package: ros-jazzy-robotiq-tactile-sdk-vendor-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 1.3.0-134-g0a3d477-2026.12.16.08.25
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-jazzy-robotiq-tactile-sdk-vendor
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 200
+Depends: ros-jazzy-robotiq-tactile-sdk-vendor (= 1.3.0-134-g0a3d477-2026.12.16.08.25)
+Filename: ./ros-jazzy-robotiq-tactile-sdk-vendor-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.25_amd64.ddeb
+Size: 178394
+MD5sum: 4ce9fe1bd6ce1e1c1ae0fce7eef2cbe9
+SHA1: 7cbaccfdf910276a790f8c2496ce9434584e69c3
+SHA256: 72c4ae41d48fa3f77995ca3877c46e6fec947da70cf9ae1b5b1b34176129e7e1
+SHA512: e7b085734da5cb51dd0b21c41a46b7d087c682022e00be1c900c078cfafb39ccd157c106801559fc959e5499ee60d5498dd0a44c5bd43b3c751d0dd38c5f560a
+Description: debug symbols for ros-jazzy-robotiq-tactile-sdk-vendor
+Build-Ids: adde170009656b8594ebefa20715976acbe2d74c
+
+Package: ros-jazzy-robotiq-tactile-sdk-vendor
+Architecture: amd64
+Version: 1.3.0-134-g0a3d477-2026.12.16.08.25
+Priority: optional
+Section: misc
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 190
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libstdc++6 (>= 13.1)
+Filename: ./ros-jazzy-robotiq-tactile-sdk-vendor_1.3.0-134-g0a3d477-2026.12.16.08.25_amd64.deb
+Size: 40916
+MD5sum: 6a32f1f93376bf04c32e444cb559b15c
+SHA1: 13d2ddc30d8239fafc3b2489c3896f5e65200b2f
+SHA256: 7fabbdfbbc055b8fc551d43fa1f47119de8963e30fcd48e304a0005fb4b78862
+SHA512: af28aa51eac1da24b61ad3c8b0b19244e03bcd7fac081ceb0f5ebb4a14acad08230925f10154b04e8d6a1630891b4550013216253c5529d99eea40bee9aef951
+Homepage: https://github.com/robotiq/robotiq-sdk/tree/main/tsf
+Description: Builds the Robotiq tactile sensors C++ SDK (github.com/robotiq/robotiq-sdk, tsf/) at a pinned release, for the ROS packages that use it.
+
+Package: ros-jazzy-robotiq-test-support
+Architecture: amd64
+Version: 1.3.0-134-g0a3d477-2026.12.16.08.26
+Priority: optional
+Section: misc
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 54
+Depends: ros-jazzy-ament-cmake-gtest, ros-jazzy-rclcpp, ros-jazzy-rcpputils
+Filename: ./ros-jazzy-robotiq-test-support_1.3.0-134-g0a3d477-2026.12.16.08.26_amd64.deb
+Size: 8540
+MD5sum: 0541bae7d49831372ebcc95568168b8c
+SHA1: c15a902e346bcc98db915e42615cd9bab0530ce9
+SHA256: 7bd19f3cc178dbc5d1844e9bd50d67d736875fcd3494aad7ce277b6bda9812b3
+SHA512: 8b95a56900ab41b3bb796c49c14fc31fcaee2b92957757f715428d9ddfba6ba48adeb8d5b5a98f3cb5a2c5a3ab153964bc95a7aeceabe2e856947eab2207d080
+Homepage: https://index.ros.org/p/robotiq_test_support/#jazzy
+Description: Shared gtest main for the test suites that create nodes.
+
+Package: ros-jazzy-robotiq-tsf-dbgsym
+Package-Type: ddeb
+Architecture: amd64
+Version: 1.3.0-134-g0a3d477-2026.12.16.08.39
+Auto-Built-Package: debug-symbols
+Priority: optional
+Section: debug
+Source: ros-jazzy-robotiq-tsf
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 7617
+Depends: ros-jazzy-robotiq-tsf (= 1.3.0-134-g0a3d477-2026.12.16.08.39)
+Filename: ./ros-jazzy-robotiq-tsf-dbgsym_1.3.0-134-g0a3d477-2026.12.16.08.39_amd64.ddeb
+Size: 6469880
+MD5sum: ee2f84cce0a2c5d0585d85e8f914c551
+SHA1: 98e657d0ef5e4e10fe11d61bbf8b52ef76d41b9e
+SHA256: 3275b75d3df0eeb32354e80c9c16926297122ca1f81306ff175c8d40b27815de
+SHA512: 57cd510ef08da21662eb6991f5ddebbee34d776d0d9dbe3ad735a1c62d77c1201160d2cf141023b93a46293d77d08fd4e1e16451fec97f729a1d6a08e6f7169b
+Description: debug symbols for ros-jazzy-robotiq-tsf
+Build-Ids: 1ea11021cfded403fd94ae7b5ee5bdfb9615e855 2611914654c5b91c7e0014bdd749c12c7a14de47 3a2b00f6b2d2b5b8913d8f09ba99c5c74fcc318e 54d6c9a17757e399bfd13883ef1cee4f6c7fcb34 6baba22ae04735c82167b3f0ae971cc0cac3c613 6f483df819528b9ee146ecaf488588700ef9be5b 9d46c1a26d8bdf0a148638d06e37d2a49e477ada 9f59730dd1ce8393512ba795316077318843adf5 bb1f4ef6edae83e4b74d9eae6af6c4007fadeee8 c8c1ae5ee9d403bf582f76774ca1c3bf5abdb8ff d8ccb1ba7d8dad6c76f947d2cf2c536f78e70b27 e3a619e4e5de8f163749b80fd2502658a24bcea2 e6c59455826e84ec6aa680263800a3f471d39325 eeb5b9b643017368969ee93e8d09ba541abc54a9
+
+Package: ros-jazzy-robotiq-tsf
+Architecture: amd64
+Version: 1.3.0-134-g0a3d477-2026.12.16.08.39
+Priority: optional
+Section: misc
+Maintainer: "Robotiq" <ros@robotiq.com>
+Installed-Size: 3499
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3.1), libpython3.12t64 (>= 3.12.1), libstdc++6 (>= 13.1), ros-jazzy-fastcdr, libeigen3-dev, python3-numpy, ros-jazzy-ament-index-cpp, ros-jazzy-geometry-msgs, ros-jazzy-launch, ros-jazzy-launch-ros, ros-jazzy-rclcpp, ros-jazzy-rclpy, ros-jazzy-robotiq-description, ros-jazzy-robotiq-tactile-sdk-vendor, ros-jazzy-rosidl-default-generators, ros-jazzy-rosidl-default-runtime, ros-jazzy-rviz2, ros-jazzy-sensor-msgs, ros-jazzy-std-msgs, ros-jazzy-tf2-ros, ros-jazzy-visualization-msgs
+Filename: ./ros-jazzy-robotiq-tsf_1.3.0-134-g0a3d477-2026.12.16.08.39_amd64.deb
+Size: 404872
+MD5sum: bdd5ad507e0b44b25a8dd29188125c81
+SHA1: f69b1e7905b944208ec6d84fe80df34187230adb
+SHA256: b5e3e24d04fdd4bb085350555a7185d845f8382a2ee9aee5f7090992b9b6a42c
+SHA512: 823eb4a9317579c4620ea706f375bef36eb359843a011226b928b21c5a81869500545f84ac9d3a128e03eadcdb65741a20019d1f9a41d4482c4da451ed550d5a
+Homepage: https://github.com/ets-laboratory/tactilesensors4
+Description: ROS 2 tactile sensing package for the Robotiq TSF-85 (Humble, Jazzy, Lyrical).
+
